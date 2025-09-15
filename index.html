@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Entreprise - Solutions Professionnelles</title>
+    <meta name="description" content="Solutions professionnelles et services de qualité pour votre entreprise. Expertise, innovation et accompagnement personnalisé.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💼</text></svg>">
+    
+    <!-- Meta SEO -->
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#2563eb">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav__brand">
+                <a href="#accueil" class="nav__logo">
+                    <span class="nav__logo-icon">💼</span>
+                    <span class="nav__logo-text">MonEntreprise</span>
+                </a>
+            </div>
+            
+            <ul class="nav__menu" id="nav-menu">
+                <li class="nav__item">
+                    <a href="#accueil" class="nav__link">Accueil</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#services" class="nav__link">Services</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#apropos" class="nav__link">À propos</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#portfolio" class="nav__link">Portfolio</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#contact" class="nav__link nav__cta">Contact</a>
+                </li>
+            </ul>
+            
+            <button class="nav__toggle" id="nav-toggle" aria-label="Menu mobile">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero__background">
+            <div class="hero__bg-gradient"></div>
+            <div class="hero__particles"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero__content">
+                <div class="hero__text">
+                    <div class="hero__badge">
+                        ✨ Développeur Full-Stack & Designer 2025
+                    </div>
+                    
+                    <h1 class="hero__title">
+                        Créons ensemble votre 
+                        <span class="hero__title-highlight">présence digitale</span>
+                        exceptionnelle
+                    </h1>
+                    
+                    <p class="hero__description">
+                        Passionné par les technologies modernes, je transforme vos idées en solutions digitales innovantes. 
+                        De la conception à la réalisation, découvrez un savoir-faire technique allié à une approche créative.
+                    </p>
+                    
+                    <div class="hero__actions">
+                        <a href="#contact" class="btn btn--primary btn--large">
+                            <span>Commencer maintenant</span>
+                            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                            </svg>
+                        </a>
+                        <a href="#services" class="btn btn--outline btn--large">
+                            <span>Découvrir nos services</span>
+                        </a>
+                    </div>
+                    
+                    <div class="hero__stats">
+                        <div class="stat">
+                            <div class="stat__number">250+</div>
+                            <div class="stat__label">Clients satisfaits</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat__number">98%</div>
+                            <div class="stat__label">Taux de réussite</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat__number">5 ans</div>
+                            <div class="stat__label">D'expérience</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero__visual">
+                    <div class="hero__image">
+                        <div class="floating-card floating-card--1">
+                            <div class="card__icon">📊</div>
+                            <div class="card__content">
+                                <div class="card__title">Croissance</div>
+                                <div class="card__value">+150%</div>
+                            </div>
+                        </div>
+                        
+                        <div class="floating-card floating-card--2">
+                            <div class="card__icon">🎯</div>
+                            <div class="card__content">
+                                <div class="card__title">Précision</div>
+                                <div class="card__value">100%</div>
+                            </div>
+                        </div>
+                        
+                        <div class="floating-card floating-card--3">
+                            <div class="card__icon">⚡</div>
+                            <div class="card__content">
+                                <div class="card__title">Rapidité</div>
+                                <div class="card__value">x3</div>
+                            </div>
+                        </div>
+                        
+                        <div class="hero__mockup">
+                            <div class="mockup__screen">
+                                <div class="mockup__header">
+                                    <div class="mockup__dots">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+                                </div>
+                                <div class="mockup__content">
+                                    <div class="mockup__chart">
+                                        <div class="chart__bar" style="height: 60%"></div>
+                                        <div class="chart__bar" style="height: 80%"></div>
+                                        <div class="chart__bar" style="height: 45%"></div>
+                                        <div class="chart__bar" style="height: 90%"></div>
+                                        <div class="chart__bar" style="height: 70%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section__header">
+                <div class="section__badge">Nos services</div>
+                <h2 class="section__title">
+                    Solutions <span class="text-gradient">complètes</span>
+                </h2>
+                <p class="section__description">
+                    Une gamme de services adaptés à vos besoins pour vous accompagner 
+                    dans tous vos projets professionnels.
+                </p>
+            </div>
+            
+            <div class="services__grid">
+                <article class="service-card service-card--featured">
+                    <div class="service-card__badge">Populaire</div>
+                    <div class="service-card__icon">
+                        <svg width="32" height="32" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Développement Web</h3>
+                    <p class="service-card__description">
+                        Sites web modernes, responsives et performants adaptés à vos besoins spécifiques.
+                    </p>
+                    <ul class="service-card__features">
+                        <li>Design sur mesure</li>
+                        <li>Responsive mobile</li>
+                        <li>Optimisation SEO</li>
+                        <li>Performance optimisée</li>
+                    </ul>
+                    <div class="service-card__price">À partir de 1 500€</div>
+                </article>
+                
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="32" height="32" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">E-commerce</h3>
+                    <p class="service-card__description">
+                        Boutiques en ligne complètes avec gestion des commandes et paiements sécurisés.
+                    </p>
+                    <ul class="service-card__features">
+                        <li>Catalogue produits</li>
+                        <li>Paiements sécurisés</li>
+                        <li>Gestion des stocks</li>
+                        <li>Analytics avancées</li>
+                    </ul>
+                    <div class="service-card__price">À partir de 2 500€</div>
+                </article>
+                
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="32" height="32" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Applications Mobiles</h3>
+                    <p class="service-card__description">
+                        Applications natives et progressives pour iOS et Android avec UX optimisée.
+                    </p>
+                    <ul class="service-card__features">
+                        <li>iOS & Android</li>
+                        <li>PWA progressives</li>
+                        <li>UX/UI moderne</li>
+                        <li>Notifications push</li>
+                    </ul>
+                    <div class="service-card__price">À partir de 3 500€</div>
+                </article>
+                
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="32" height="32" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Marketing Digital</h3>
+                    <p class="service-card__description">
+                        Stratégies digitales complètes pour développer votre présence en ligne.
+                    </p>
+                    <ul class="service-card__features">
+                        <li>SEO & référencement</li>
+                        <li>Réseaux sociaux</li>
+                        <li>Publicité en ligne</li>
+                        <li>Analytics & reporting</li>
+                    </ul>
+                    <div class="service-card__price">À partir de 800€/mois</div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="apropos" class="about">
+        <div class="container">
+            <div class="about__content">
+                <div class="about__text">
+                    <div class="section__header section__header--left">
+                        <div class="section__badge">Notre expertise</div>
+                        <h2 class="section__title">
+                            <span class="text-gradient">5 années</span> d'innovation
+                        </h2>
+                        <p class="section__description">
+                            Depuis 2020, nous accompagnons les entreprises dans leur transformation 
+                            digitale avec passion et expertise.
+                        </p>
+                    </div>
+                    
+                    <div class="about__features">
+                        <div class="feature">
+                            <div class="feature__icon">🎯</div>
+                            <div class="feature__content">
+                                <h4 class="feature__title">Approche personnalisée</h4>
+                                <p class="feature__description">
+                                    Chaque projet est unique et mérite une attention particulière.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature">
+                            <div class="feature__icon">⚡</div>
+                            <div class="feature__content">
+                                <h4 class="feature__title">Technologies modernes</h4>
+                                <p class="feature__description">
+                                    Nous utilisons les dernières technologies pour des résultats optimaux.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature">
+                            <div class="feature__icon">🤝</div>
+                            <div class="feature__content">
+                                <h4 class="feature__title">Accompagnement complet</h4>
+                                <p class="feature__description">
+                                    De la conception à la maintenance, nous sommes là pour vous.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about__visual">
+                    <div class="about__image">
+                        <div class="team-grid">
+                            <div class="team-member">
+                                <div class="member__avatar">👨‍💼</div>
+                                <div class="member__info">
+                                    <div class="member__name">CEO & Fondateur</div>
+                                </div>
+                            </div>
+                            <div class="team-member">
+                                <div class="member__avatar">👩‍💻</div>
+                                <div class="member__info">
+                                    <div class="member__name">Lead Developer</div>
+                                </div>
+                            </div>
+                            <div class="team-member">
+                                <div class="member__avatar">👨‍🎨</div>
+                                <div class="member__info">
+                                    <div class="member__name">UI/UX Designer</div>
+                                </div>
+                            </div>
+                            <div class="team-member">
+                                <div class="member__avatar">👩‍📊</div>
+                                <div class="member__info">
+                                    <div class="member__name">Marketing Manager</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about__stats">
+                        <div class="stat-card">
+                            <div class="stat-card__number">250+</div>
+                            <div class="stat-card__label">Projets réalisés</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-card__number">98%</div>
+                            <div class="stat-card__label">Clients satisfaits</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section__header">
+                <div class="section__badge">Nos réalisations</div>
+                <h2 class="section__title">
+                    Portfolio <span class="text-gradient">récent</span>
+                </h2>
+                <p class="section__description">
+                    Découvrez quelques-unes de nos réalisations récentes qui illustrent 
+                    notre savoir-faire et notre créativité.
+                </p>
+            </div>
+            
+            <div class="portfolio__filters">
+                <button class="filter-btn filter-btn--active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="web">Sites Web</button>
+                <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+            </div>
+            
+            <div class="portfolio__grid">
+                <article class="portfolio-item" data-category="web">
+                    <div class="portfolio-item__image">
+                        <div class="portfolio-preview">
+                            <div class="preview-browser">
+                                <div class="browser__header">
+                                    <div class="browser__dots">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+                                </div>
+                                <div class="browser__content">
+                                    <div class="content-block content-block--header"></div>
+                                    <div class="content-block content-block--text"></div>
+                                    <div class="content-block content-block--text content-block--short"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-item__overlay">
+                            <div class="portfolio-item__content">
+                                <h3 class="portfolio-item__title">Site Corporate</h3>
+                                <p class="portfolio-item__description">Site vitrine moderne pour entreprise</p>
+                                <div class="portfolio-item__tags">
+                                    <span class="tag">HTML5</span>
+                                    <span class="tag">CSS3</span>
+                                    <span class="tag">JavaScript</span>
+                                </div>
+                            </div>
+                            <div class="portfolio-item__actions">
+                                <button class="btn-icon" aria-label="Voir le projet">
+                                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="portfolio-item" data-category="ecommerce">
+                    <div class="portfolio-item__image">
+                        <div class="portfolio-preview">
+                            <div class="preview-mobile">
+                                <div class="mobile__screen">
+                                    <div class="mobile__header"></div>
+                                    <div class="mobile__content">
+                                        <div class="product-grid">
+                                            <div class="product-item"></div>
+                                            <div class="product-item"></div>
+                                            <div class="product-item"></div>
+                                            <div class="product-item"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-item__overlay">
+                            <div class="portfolio-item__content">
+                                <h3 class="portfolio-item__title">Boutique Mode</h3>
+                                <p class="portfolio-item__description">E-commerce responsive avec paiements</p>
+                                <div class="portfolio-item__tags">
+                                    <span class="tag">React</span>
+                                    <span class="tag">Node.js</span>
+                                    <span class="tag">Stripe</span>
+                                </div>
+                            </div>
+                            <div class="portfolio-item__actions">
+                                <button class="btn-icon" aria-label="Voir le projet">
+                                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="portfolio-item" data-category="mobile">
+                    <div class="portfolio-item__image">
+                        <div class="portfolio-preview">
+                            <div class="preview-app">
+                                <div class="app__screen">
+                                    <div class="app__header">
+                                        <div class="app__time">9:41</div>
+                                        <div class="app__battery">🔋</div>
+                                    </div>
+                                    <div class="app__content">
+                                        <div class="app__chart">
+                                            <div class="chart__circle"></div>
+                                        </div>
+                                        <div class="app__stats">
+                                            <div class="stat-bar"></div>
+                                            <div class="stat-bar"></div>
+                                            <div class="stat-bar"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-item__overlay">
+                            <div class="portfolio-item__content">
+                                <h3 class="portfolio-item__title">App Fitness</h3>
+                                <p class="portfolio-item__description">Application mobile de suivi sportif</p>
+                                <div class="portfolio-item__tags">
+                                    <span class="tag">React Native</span>
+                                    <span class="tag">Firebase</span>
+                                    <span class="tag">Charts</span>
+                                </div>
+                            </div>
+                            <div class="portfolio-item__actions">
+                                <button class="btn-icon" aria-label="Voir le projet">
+                                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section__header">
+                <div class="section__badge">Parlons de votre projet</div>
+                <h2 class="section__title">
+                    Prêt à <span class="text-gradient">commencer</span> ?
+                </h2>
+                <p class="section__description">
+                    Contactez-nous dès aujourd'hui pour discuter de votre projet. 
+                    Devis gratuit et réponse rapide garantie.
+                </p>
+            </div>
+            
+            <div class="contact__content">
+                <div class="contact__info">
+                    <div class="contact-card">
+                        <div class="contact-card__icon">📱</div>
+                        <div class="contact-card__content">
+                            <h4 class="contact-card__title">Téléphone</h4>
+                            <p class="contact-card__text">+33 1 23 45 67 89</p>
+                            <small class="contact-card__note">Lun-Ven 9h-18h</small>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-card__icon">✉️</div>
+                        <div class="contact-card__content">
+                            <h4 class="contact-card__title">Email</h4>
+                            <p class="contact-card__text">contact@monentreprise.fr</p>
+                            <small class="contact-card__note">Réponse sous 24h</small>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-card__icon">📍</div>
+                        <div class="contact-card__content">
+                            <h4 class="contact-card__title">Adresse</h4>
+                            <p class="contact-card__text">123 Rue de l'Innovation<br>75001 Paris, France</p>
+                            <small class="contact-card__note">Sur rendez-vous</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact__form" id="contact-form">
+                    <div class="form__row">
+                        <div class="form__group">
+                            <label for="name" class="form__label">Nom complet *</label>
+                            <input type="text" id="name" name="name" class="form__input" required>
+                        </div>
+                        <div class="form__group">
+                            <label for="email" class="form__label">Email *</label>
+                            <input type="email" id="email" name="email" class="form__input" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form__row">
+                        <div class="form__group">
+                            <label for="company" class="form__label">Entreprise</label>
+                            <input type="text" id="company" name="company" class="form__input">
+                        </div>
+                        <div class="form__group">
+                            <label for="budget" class="form__label">Budget estimé</label>
+                            <select id="budget" name="budget" class="form__select">
+                                <option value="">Sélectionnez</option>
+                                <option value="1000-3000">1 000€ - 3 000€</option>
+                                <option value="3000-5000">3 000€ - 5 000€</option>
+                                <option value="5000-10000">5 000€ - 10 000€</option>
+                                <option value="10000+">10 000€+</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="service" class="form__label">Service souhaité</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox">
+                                <input type="checkbox" name="services[]" value="web">
+                                <span class="checkbox__mark">✓</span>
+                                Site web
+                            </label>
+                            <label class="checkbox">
+                                <input type="checkbox" name="services[]" value="ecommerce">
+                                <span class="checkbox__mark">✓</span>
+                                E-commerce
+                            </label>
+                            <label class="checkbox">
+                                <input type="checkbox" name="services[]" value="mobile">
+                                <span class="checkbox__mark">✓</span>
+                                App mobile
+                            </label>
+                            <label class="checkbox">
+                                <input type="checkbox" name="services[]" value="marketing">
+                                <span class="checkbox__mark">✓</span>
+                                Marketing
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="message" class="form__label">Message *</label>
+                        <textarea id="message" name="message" class="form__textarea" rows="5" 
+                                  placeholder="Décrivez votre projet..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn--primary btn--large btn--full">
+                        <span>Envoyer le message</span>
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <a href="#accueil" class="footer__logo">
+                        <span class="footer__logo-icon">💼</span>
+                        <span class="footer__logo-text">MonEntreprise</span>
+                    </a>
+                    <p class="footer__description">
+                        Solutions professionnelles et accompagnement personnalisé 
+                        pour le succès de votre entreprise.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+                
+                <div class="footer__links">
+                    <div class="footer__column">
+                        <h4 class="footer__title">Services</h4>
+                        <ul class="footer__list">
+                            <li><a href="#" class="footer__link">Développement Web</a></li>
+                            <li><a href="#" class="footer__link">E-commerce</a></li>
+                            <li><a href="#" class="footer__link">Applications Mobiles</a></li>
+                            <li><a href="#" class="footer__link">Marketing Digital</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__column">
+                        <h4 class="footer__title">Entreprise</h4>
+                        <ul class="footer__list">
+                            <li><a href="#" class="footer__link">À propos</a></li>
+                            <li><a href="#" class="footer__link">Portfolio</a></li>
+                            <li><a href="#" class="footer__link">Blog</a></li>
+                            <li><a href="#" class="footer__link">Carrières</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__column">
+                        <h4 class="footer__title">Support</h4>
+                        <ul class="footer__list">
+                            <li><a href="#" class="footer__link">Contact</a></li>
+                            <li><a href="#" class="footer__link">FAQ</a></li>
+                            <li><a href="#" class="footer__link">Documentation</a></li>
+                            <li><a href="#" class="footer__link">Support</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <div class="footer__bottom-content">
+                    <p class="footer__copyright">
+                        &copy; 2025 MonEntreprise. Tous droits réservés.
+                    </p>
+                    <div class="footer__legal">
+                        <a href="#" class="footer__link">Mentions légales</a>
+                        <a href="#" class="footer__link">Politique de confidentialité</a>
+                        <a href="#" class="footer__link">CGV</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top" aria-label="Retour en haut">
+        <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+        </svg>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fond gradient -->
+  <defs>
+    <linearGradient id="gradient5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8e44ad;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#9b59b6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accent5" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#e74c3c;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c0392b;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Fond principal -->
+  <rect width="400" height="300" fill="url(#gradient5)"/>
+  
+  <!-- Éléments décoratifs -->
+  <circle cx="350" cy="80" r="20" fill="rgba(255,255,255,0.1)"/>
+  <circle cx="50" cy="220" r="30" fill="rgba(255,255,255,0.08)"/>
+  <rect x="300" y="180" width="35" height="25" rx="5" fill="rgba(255,255,255,0.12)"/>
+  
+  <!-- Interface marketplace artisan -->
+  <rect x="40" y="50" width="320" height="200" rx="16" fill="white" opacity="0.97"/>
+  
+  <!-- Header marketplace -->
+  <rect x="50" y="60" width="300" height="35" rx="8" fill="url(#accent5)"/>
+  <circle cx="70" cy="77" r="7" fill="white"/>
+  <rect x="85" y="72" width="70" height="10" rx="5" fill="white"/>
+  <rect x="280" y="68" width="60" height="18" rx="9" fill="white" opacity="0.9"/>
+  
+  <!-- Catégories artisans -->
+  <rect x="60" y="110" width="40" height="6" rx="3" fill="#e74c3c"/>
+  <rect x="110" y="110" width="50" height="6" rx="3" fill="#ecf0f1"/>
+  <rect x="170" y="110" width="45" height="6" rx="3" fill="#ecf0f1"/>
+  <rect x="225" y="110" width="55" height="6" rx="3" fill="#ecf0f1"/>
+  
+  <!-- Produits artisanaux -->
+  <rect x="60" y="130" width="70" height="50" rx="8" fill="#f8f9fa"/>
+  <rect x="60" y="185" width="50" height="6" rx="3" fill="#bdc3c7"/>
+  <rect x="60" y="195" width="35" height="10" rx="5" fill="#e74c3c"/>
+  
+  <rect x="145" y="130" width="70" height="50" rx="8" fill="#f8f9fa"/>
+  <rect x="145" y="185" width="55" height="6" rx="3" fill="#bdc3c7"/>
+  <rect x="145" y="195" width="40" height="10" rx="5" fill="#e74c3c"/>
+  
+  <rect x="230" y="130" width="70" height="50" rx="8" fill="#f8f9fa"/>
+  <rect x="230" y="185" width="60" height="6" rx="3" fill="#bdc3c7"/>
+  <rect x="230" y="195" width="45" height="10" rx="5" fill="#e74c3c"/>
+  
+  <!-- Sidebar artisan -->
+  <rect x="315" y="130" width="25" height="70" rx="6" fill="#f39c12"/>
+  <circle cx="327" cy="145" r="5" fill="white"/>
+  <rect x="320" y="160" width="15" height="3" rx="1" fill="white"/>
+  <rect x="320" y="168" width="18" height="3" rx="1" fill="white"/>
+  <rect x="320" y="180" width="15" height="8" rx="4" fill="white"/>
+  
+  <!-- Search bar -->
+  <rect x="60" y="215" width="180" height="18" rx="9" fill="#ecf0f1"/>
+  <circle cx="230" cy="224" r="6" fill="#e74c3c"/>
+  
+  <!-- Badge "Marketplace" -->
+  <rect x="130" y="20" width="140" height="24" rx="12" fill="white"/>
+  <text x="200" y="35" text-anchor="middle" fill="#8e44ad" font-family="Arial, sans-serif" font-size="12" font-weight="bold">MARKETPLACE</text>
+</svg>
